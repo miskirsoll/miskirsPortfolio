@@ -1,0 +1,32 @@
+[
+  {
+    "id": "project-1",
+    "title": "Personal Portfolio Website",
+    "description": "A dynamic portfolio site built with Next.js and Tailwind CSS to showcase experience, projects, documents, and teaching materials.",
+    "image": "/images/project-placeholder-1.svg",
+    "tags": ["Next.js", "TypeScript", "Tailwind CSS"],
+    "liveUrl": "",
+    "repoUrl": "https://github.com/miskirsoll/miskirsPortfolio",
+    "featured": true
+  },
+  {
+    "id": "project-2",
+    "title": "Task Management App",
+    "description": "A full-stack task management application with authentication, real-time updates, and a clean, responsive UI. Replace with a real project.",
+    "image": "/images/project-placeholder-2.svg",
+    "tags": ["React", "Node.js", "PostgreSQL"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "featured": true
+  },
+  {
+    "id": "project-3",
+    "title": "Data Visualization Dashboard",
+    "description": "An interactive dashboard for exploring datasets with charts and filters. Replace with a real project.",
+    "image": "/images/project-placeholder-3.svg",
+    "tags": ["Python", "Data Analysis"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "featured": false
+  }
+]
