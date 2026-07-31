@@ -1,0 +1,22 @@
+[
+  {
+    "category": "Languages",
+    "items": ["JavaScript", "TypeScript", "Python", "SQL"]
+  },
+  {
+    "category": "Frontend",
+    "items": ["React", "Next.js", "Tailwind CSS", "HTML/CSS"]
+  },
+  {
+    "category": "Backend",
+    "items": ["Node.js", "Express", "REST APIs", "PostgreSQL"]
+  },
+  {
+    "category": "Tools & Practices",
+    "items": ["Git", "Docker", "CI/CD", "Agile/Scrum", "Testing"]
+  },
+  {
+    "category": "Teaching",
+    "items": ["Curriculum design", "Public speaking", "Mentoring", "Workshop facilitation"]
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "edu-1",
+    "degree": "B.Sc. in Computer Science",
+    "institution": "Example University",
+    "location": "Addis Ababa, Ethiopia",
+    "startDate": "2016",
+    "endDate": "2020",
+    "details": "Graduated with a focus on software engineering and data structures. Replace with your actual degree details in data/education.json."
+  }
+]

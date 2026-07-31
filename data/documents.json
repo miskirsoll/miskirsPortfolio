@@ -1,0 +1,34 @@
+[
+  {
+    "id": "doc-1",
+    "title": "Curriculum Vitae",
+    "description": "My up-to-date CV summarizing experience, education, and skills.",
+    "category": "CV & Resume",
+    "fileUrl": "/documents/cv-placeholder.pdf",
+    "fileType": "PDF"
+  },
+  {
+    "id": "doc-2",
+    "title": "Cover Letter Template",
+    "description": "A general-purpose cover letter, adaptable per application.",
+    "category": "CV & Resume",
+    "fileUrl": "/documents/cover-letter-placeholder.pdf",
+    "fileType": "PDF"
+  },
+  {
+    "id": "doc-3",
+    "title": "Software Engineering Certificate",
+    "description": "Certificate of completion for a professional software engineering program.",
+    "category": "Certificates",
+    "fileUrl": "/documents/certificate-placeholder.pdf",
+    "fileType": "PDF"
+  },
+  {
+    "id": "doc-4",
+    "title": "Research/Technical Report Sample",
+    "description": "A sample technical report or research write-up demonstrating written communication skills.",
+    "category": "Reports",
+    "fileUrl": "/documents/report-placeholder.pdf",
+    "fileType": "PDF"
+  }
+]

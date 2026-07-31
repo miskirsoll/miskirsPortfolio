@@ -1,0 +1,23 @@
+{
+  "name": "Miskir",
+  "title": "Software Engineer & Educator",
+  "tagline": "I build reliable software and enjoy teaching others how to do the same.",
+  "bio": "I'm a software engineer with a passion for building clean, dependable products and sharing what I learn along the way. This portfolio brings together my work experience, projects, prepared documents, and teaching materials in one place. Replace this bio in data/profile.json with your own story.",
+  "location": "City, Country",
+  "email": "miskirsoll@gmail.com",
+  "phone": "",
+  "avatar": "/images/avatar-placeholder.svg",
+  "resumeUrl": "/documents/cv-placeholder.pdf",
+  "availableForWork": true,
+  "social": {
+    "github": "https://github.com/miskirsoll",
+    "linkedin": "https://www.linkedin.com/in/",
+    "twitter": "",
+    "website": ""
+  },
+  "highlights": [
+    { "label": "Years of experience", "value": "3+" },
+    { "label": "Projects shipped", "value": "10+" },
+    { "label": "Students taught", "value": "100+" }
+  ]
+}

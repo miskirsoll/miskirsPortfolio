@@ -1,0 +1,23 @@
+[
+  {
+    "id": "teach-1",
+    "title": "Introduction to Programming",
+    "audience": "University sophomores",
+    "period": "2020 - 2022",
+    "description": "Foundational course covering variables, control flow, functions, and basic data structures using Python.",
+    "materials": [
+      { "label": "Course Syllabus", "fileUrl": "/documents/teaching-syllabus-placeholder.pdf" },
+      { "label": "Slide Deck: Week 1", "fileUrl": "/documents/teaching-slides-placeholder.pdf" }
+    ]
+  },
+  {
+    "id": "teach-2",
+    "title": "Web Development Workshop",
+    "audience": "Bootcamp students",
+    "period": "2021",
+    "description": "A hands-on workshop introducing HTML, CSS, and JavaScript fundamentals, culminating in a small group project.",
+    "materials": [
+      { "label": "Workshop Handbook", "fileUrl": "/documents/teaching-handbook-placeholder.pdf" }
+    ]
+  }
+]
