@@ -31,11 +31,13 @@ export default function ExperienceItem({
       <p className="mt-2 text-sm leading-relaxed text-foreground/90">
         {item.summary}
       </p>
-      <ul className="mt-3 list-disc space-y-1.5 pl-4 text-sm leading-relaxed text-muted">
-        {item.bullets.map((bullet, i) => (
-          <li key={i}>{bullet}</li>
-        ))}
-      </ul>
+      {item.bullets.length > 0 && (
+        <ul className="mt-3 list-disc space-y-1.5 pl-4 text-sm leading-relaxed text-muted">
+          {item.bullets.map((bullet, i) => (
+            <li key={i}>{bullet}</li>
+          ))}
+        </ul>
+      )}
       <div className="mt-3 flex flex-wrap gap-2">
         {item.tags.map((tag) => (
           <Badge key={tag}>{tag}</Badge>

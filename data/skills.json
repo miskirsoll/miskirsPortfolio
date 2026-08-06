@@ -1,22 +1,45 @@
 [
   {
-    "category": "Languages",
-    "items": ["JavaScript", "TypeScript", "Python", "SQL"]
+    "category": "TVET & Curriculum",
+    "items": [
+      "TVET Policy & Strategy",
+      "Digital Transformation Leadership",
+      "Competency-Based Curriculum Design",
+      "Digital Content Development",
+      "Gender-Responsive Pedagogy",
+      "Project Management"
+    ]
   },
   {
-    "category": "Frontend",
-    "items": ["React", "Next.js", "Tailwind CSS", "HTML/CSS"]
+    "category": "E-Learning & LMS",
+    "items": ["Moodle", "Moodle System Administration", "SCORM", "Canvas", "Open edX", "Google Classroom", "Kolibri"]
   },
   {
-    "category": "Backend",
-    "items": ["Node.js", "Express", "REST APIs", "PostgreSQL"]
+    "category": "Accessibility & Inclusive Design",
+    "items": ["Universal Design for Learning (UDL)", "Assistive Technology (Narrator, Magnifier, Voice Access, Live Captions)", "Alt Text & Captioning"]
   },
   {
-    "category": "Tools & Practices",
-    "items": ["Git", "Docker", "CI/CD", "Agile/Scrum", "Testing"]
+    "category": "Authoring & Multimedia Tools",
+    "items": ["Articulate 360", "Adobe Captivate", "H5P", "eXeLearning", "Lumi", "Mindsmith.ai", "Adobe Photoshop", "Premiere Pro", "After Effects", "Canva", "Blender", "Dreamweaver"]
   },
   {
-    "category": "Teaching",
-    "items": ["Curriculum design", "Public speaking", "Mentoring", "Workshop facilitation"]
+    "category": "AI & Prompt Engineering",
+    "items": ["ChatGPT", "Claude", "Gemini", "Prompt Engineering"]
+  },
+  {
+    "category": "Programming & Databases",
+    "items": ["PHP", "C++", "Java", "Visual Basic (VB6, VB.NET)", "HTML", "CSS", "JavaScript", "SQL Server", "MySQL", "MS Access"]
+  },
+  {
+    "category": "Platforms & Networking",
+    "items": ["Windows 11", "Windows Server", "Linux (Ubuntu, Red Hat)", "Cisco CCNA Networking", "Huawei HCIA-Datacom"]
+  },
+  {
+    "category": "Office & Productivity",
+    "items": ["Microsoft Office (Word, Excel, PowerPoint)", "Google Workspace for Education", "OpenOffice"]
+  },
+  {
+    "category": "Professional Networks",
+    "items": ["UNESCO-UNEVOC Network", "Cisco Networking Academy Instructor", "Huawei ICT Academy Instructor"]
   }
 ]

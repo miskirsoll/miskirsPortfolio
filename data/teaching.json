@@ -1,23 +1,36 @@
 [
   {
     "id": "teach-1",
-    "title": "Introduction to Programming",
-    "audience": "University sophomores",
-    "period": "2020 - 2022",
-    "description": "Foundational course covering variables, control flow, functions, and basic data structures using Python.",
-    "materials": [
-      { "label": "Course Syllabus", "fileUrl": "/documents/teaching-syllabus-placeholder.pdf" },
-      { "label": "Slide Deck: Week 1", "fileUrl": "/documents/teaching-slides-placeholder.pdf" }
-    ]
+    "title": "Undergraduate ICT Courses",
+    "audience": "TVET undergraduate students",
+    "period": "2015 - Present",
+    "description": "Courses taught: Computer Fundamentals, Database Management Systems (DBMS), Network Fundamentals, Multimedia Development, Web Programming and Web Development (HTML, CSS, JavaScript), and Java, C++, and PHP Programming.",
+    "materials": []
   },
   {
     "id": "teach-2",
-    "title": "Web Development Workshop",
-    "audience": "Bootcamp students",
-    "period": "2021",
-    "description": "A hands-on workshop introducing HTML, CSS, and JavaScript fundamentals, culminating in a small group project.",
+    "title": "Digital Competencies for TVET Teachers",
+    "audience": "TVET teachers nationwide",
+    "period": "2024 - 2025",
+    "description": "Lead Facilitator for a national training program by the Ministry of Labour and Skills covering digital literacy, content development, and blended-learning delivery.",
+    "materials": []
+  },
+  {
+    "id": "teach-3",
+    "title": "TVET Trainer Capacity-Building (EASE Project)",
+    "audience": "~340 trainers from 24 polytechnic TVET institutes",
+    "period": "2025 - Present",
+    "description": "Designed and delivered a blended-learning program (two 20-day online rounds plus 5 days face-to-face) with 10+ authored lessons on innovative pedagogy, AI in education, digital content development, and Moodle LMS usage and security.",
     "materials": [
-      { "label": "Workshop Handbook", "fileUrl": "/documents/teaching-handbook-placeholder.pdf" }
+      { "label": "Digital Content Portfolio", "fileUrl": "https://nlmsd.ftveti.edu.et" }
     ]
+  },
+  {
+    "id": "teach-4",
+    "title": "Training-of-Trainers (ToT): Digital Literacy & Blended Learning",
+    "audience": "TVET trainers nationwide",
+    "period": "2023 - 2025",
+    "description": "Designed and delivered ToT programs for over 1,200 TVET trainers covering digital literacy, content development, Moodle LMS, Google Workspace for Education, and applied AI.",
+    "materials": []
   }
 ]

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, Download, Mail } from "lucide-react";
 import Section from "@/components/Section";
 import Reveal from "@/components/Reveal";
@@ -17,59 +18,76 @@ export default function Home() {
 
   return (
     <>
-      <section className="mx-auto flex max-w-5xl flex-col items-start gap-6 px-6 pb-20 pt-16 sm:pt-24">
-        <Reveal>
-          {profile.availableForWork && (
-            <span className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 text-xs font-medium text-muted">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-              Available for opportunities
-            </span>
+      <section className="mx-auto flex max-w-5xl flex-col gap-10 px-6 pb-20 pt-16 sm:pt-24 md:flex-row md:items-center">
+        <div className="flex flex-1 flex-col items-start gap-6">
+          <Reveal>
+            {profile.availableForWork && (
+              <span className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 text-xs font-medium text-muted">
+                <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                Available for opportunities
+              </span>
+            )}
+          </Reveal>
+
+          <Reveal delay={0.05}>
+            <h1 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
+              Hi, I&apos;m {profile.name}.
+              <br />
+              <span className="text-accent">{profile.title}</span>
+            </h1>
+          </Reveal>
+
+          <Reveal delay={0.1}>
+            <p className="max-w-2xl text-lg leading-relaxed text-muted">
+              {profile.bio}
+            </p>
+          </Reveal>
+
+          <Reveal delay={0.15}>
+            <div className="flex flex-wrap gap-3 pt-2">
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-accent-foreground transition-opacity hover:opacity-90"
+              >
+                Get in touch <Mail size={15} />
+              </Link>
+              <a
+                href={profile.resumeUrl}
+                download
+                className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:bg-surface"
+              >
+                Download CV <Download size={15} />
+              </a>
+            </div>
+          </Reveal>
+
+          {profile.highlights?.length > 0 && (
+            <Reveal delay={0.2} className="w-full pt-10">
+              <div className="grid grid-cols-1 gap-6 border-t border-border pt-8 sm:grid-cols-3">
+                {profile.highlights.map((h) => (
+                  <div key={h.label}>
+                    <p className="text-2xl font-semibold text-foreground">
+                      {h.value}
+                    </p>
+                    <p className="text-sm text-muted">{h.label}</p>
+                  </div>
+                ))}
+              </div>
+            </Reveal>
           )}
-        </Reveal>
+        </div>
 
-        <Reveal delay={0.05}>
-          <h1 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
-            Hi, I&apos;m {profile.name}.
-            <br />
-            <span className="text-accent">{profile.title}</span>
-          </h1>
-        </Reveal>
-
-        <Reveal delay={0.1}>
-          <p className="max-w-2xl text-lg leading-relaxed text-muted">
-            {profile.bio}
-          </p>
-        </Reveal>
-
-        <Reveal delay={0.15}>
-          <div className="flex flex-wrap gap-3 pt-2">
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-accent-foreground transition-opacity hover:opacity-90"
-            >
-              Get in touch <Mail size={15} />
-            </Link>
-            <a
-              href={profile.resumeUrl}
-              download
-              className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:bg-surface"
-            >
-              Download CV <Download size={15} />
-            </a>
-          </div>
-        </Reveal>
-
-        {profile.highlights?.length > 0 && (
-          <Reveal delay={0.2} className="w-full pt-10">
-            <div className="grid grid-cols-1 gap-6 border-t border-border pt-8 sm:grid-cols-3">
-              {profile.highlights.map((h) => (
-                <div key={h.label}>
-                  <p className="text-2xl font-semibold text-foreground">
-                    {h.value}
-                  </p>
-                  <p className="text-sm text-muted">{h.label}</p>
-                </div>
-              ))}
+        {profile.avatar && (
+          <Reveal delay={0.1} className="flex justify-center md:justify-end">
+            <div className="relative h-40 w-40 shrink-0 overflow-hidden rounded-full border border-border sm:h-48 sm:w-48">
+              <Image
+                src={profile.avatar}
+                alt={profile.name}
+                fill
+                sizes="192px"
+                className="object-cover"
+                priority
+              />
             </div>
           </Reveal>
         )}
@@ -91,6 +109,14 @@ export default function Home() {
               </div>
             </Reveal>
           ))}
+        </div>
+        <div className="mt-8">
+          <Link
+            href="/certificates"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:underline"
+          >
+            View certifications & training <ArrowRight size={15} />
+          </Link>
         </div>
       </Section>
 

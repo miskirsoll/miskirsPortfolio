@@ -1,5 +1,9 @@
-import { FileDown, GraduationCap } from "lucide-react";
+import { ExternalLink, FileDown, GraduationCap } from "lucide-react";
 import type { TeachingItem } from "@/lib/content";
+
+function isExternal(url: string) {
+  return /^https?:\/\//i.test(url);
+}
 
 export default function TeachingCard({ item }: { item: TeachingItem }) {
   return (
@@ -22,17 +26,30 @@ export default function TeachingCard({ item }: { item: TeachingItem }) {
       </p>
       {item.materials.length > 0 && (
         <div className="mt-4 flex flex-wrap gap-3">
-          {item.materials.map((material) => (
-            <a
-              key={material.label}
-              href={material.fileUrl}
-              download
-              className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1.5 text-xs font-medium text-foreground/80 hover:bg-background hover:text-foreground"
-            >
-              <FileDown size={13} />
-              {material.label}
-            </a>
-          ))}
+          {item.materials.map((material) =>
+            isExternal(material.fileUrl) ? (
+              <a
+                key={material.label}
+                href={material.fileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1.5 text-xs font-medium text-foreground/80 hover:bg-background hover:text-foreground"
+              >
+                <ExternalLink size={13} />
+                {material.label}
+              </a>
+            ) : (
+              <a
+                key={material.label}
+                href={material.fileUrl}
+                download
+                className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1.5 text-xs font-medium text-foreground/80 hover:bg-background hover:text-foreground"
+              >
+                <FileDown size={13} />
+                {material.label}
+              </a>
+            )
+          )}
         </div>
       )}
     </div>
