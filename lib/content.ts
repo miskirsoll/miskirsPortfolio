@@ -6,6 +6,7 @@ import projects from "@/data/projects.json";
 import documents from "@/data/documents.json";
 import teaching from "@/data/teaching.json";
 import publications from "@/data/publications.json";
+import certificates from "@/data/certificates.json";
 
 export type Profile = typeof profile;
 
@@ -107,4 +108,29 @@ export function getTeaching(): TeachingItem[] {
 
 export function getPublications(): string[] {
   return publications;
+}
+
+export type Certificate = {
+  id: string;
+  title: string;
+  issuer: string;
+  date: string;
+  expires: string;
+  credentialId: string;
+  verifyUrl: string;
+  description: string;
+  fileUrl: string;
+  category: string;
+};
+
+export function getCertificates(): Certificate[] {
+  return certificates;
+}
+
+export function getCertificatesByCategory(): Record<string, Certificate[]> {
+  return certificates.reduce<Record<string, Certificate[]>>((acc, cert) => {
+    acc[cert.category] = acc[cert.category] || [];
+    acc[cert.category].push(cert);
+    return acc;
+  }, {});
 }

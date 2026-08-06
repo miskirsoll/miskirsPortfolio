@@ -1,41 +1,178 @@
 [
   {
-    "id": "job-1",
-    "role": "Head, Information Technology Department (previously ICT Lecturer)",
+    "id": "exp-1",
+    "role": "Head, Information Technology Department",
+    "company": "Federal Technical and Vocational Education and Training Institute (FTVETI)",
+    "location": "Addis Ababa, Ethiopia",
+    "startDate": "Jan 2021",
+    "endDate": "Present",
+    "summary": "Leads the Information Technology Department of Ethiopia's federal TVET teacher-training institute, supervising approximately 30 academic and technical staff.",
+    "bullets": [
+      "Plans, manages, and reports on all teaching and learning services of the department, including academic scheduling, workload planning, departmental planning, and performance reporting.",
+      "Manages the department's ICT laboratories and equipment, departmental budget, and examination processes (both paper-based and online).",
+      "Leads curriculum development, review, and internal approval for the department's undergraduate ICT and cybersecurity programs.",
+      "Holds institutional responsibility for the department's use of the Learning Management System, including course provisioning, online assessment, and staff support.",
+      "Represents the department in national and donor-funded TVET digitalization initiatives (EASE, KOICA, MOPEDE, UNESCO-UNEVOC).",
+      "Introduced departmental measures to encourage female enrolment and increase female staff recruitment in ICT, and established an additional computer laboratory on the ground floor for trainees with a disability."
+    ],
+    "tags": ["Leadership", "TVET Policy", "Department Management"]
+  },
+  {
+    "id": "exp-2",
+    "role": "ICT Lecturer",
     "company": "Federal Technical and Vocational Education and Training Institute (FTVETI)",
     "location": "Addis Ababa, Ethiopia",
     "startDate": "Sep 2015",
     "endDate": "Present",
-    "summary": "Leading digital transformation, curriculum development, and capacity-building for Ethiopia's TVET system. Joined as ICT Lecturer in 2015 and was appointed Department Head in 2022, taking on institute-wide leadership of the IT Department from January 2021.",
+    "summary": "Delivers undergraduate teaching on the Institute's technical-teacher-education and ICT degree programmes, training future and serving TVET teachers.",
     "bullets": [
-      "Designed and delivered a blended-learning Capacity-Building Program for trainers across 24 polytechnic TVET institutes under the EASE project (45 expert-days total), authoring 10+ lessons on innovative pedagogy, AI in education, digital content development, and Moodle LMS usage and security.",
-      "Designed and delivered Training-of-Trainers (ToT) programs for over 1,200 TVET trainers in digital literacy, content development, Moodle LMS, Google Workspace for Education, applied AI, and blended-learning delivery (2023–2025).",
-      "Administer the National TVET Learning Management System (previously the Federal TVET Institute's Moodle instance): user and course management, plugin installation, online assessment administration, and student registration/reporting.",
-      "Principal Author of the Vocationalization of General Secondary Education Curriculum Framework (Grades 9–12), adopted nationwide in 2022; also contributed to national ICT-related TVET occupational standards and curricula (2018–2023).",
-      "Lead Facilitator for \"Digital Competencies for TVET Teachers,\" a national training program by the Ministry of Labour and Skills (2024–2025).",
-      "Department Project Coordinator for the five-year KOICA Capacity-Building Partnership, leading industry training, curriculum modernization, textbook development, and a pilot digital-content initiative."
+      "Courses taught: Computer Fundamentals; Multimedia Development; Web Programming and Web Development (HTML, CSS, JavaScript); Database Management Systems; Network Fundamentals; Java, C++, and PHP Programming.",
+      "Teaches in blended mode, delivering course materials, activities, assignments, and assessments through Moodle alongside face-to-face sessions.",
+      "Applies learner-centred methods — collaborative tasks, interactive activities, project work, and personalised learning pathways — with the trainer acting as facilitator.",
+      "Designs and marks online assessments in Moodle, including quizzes drawn from question banks, and provides written feedback on submitted assignments.",
+      "Applies accessibility practice as standard in all teaching materials (alt text on images, captions on video) and instructs trainees to do the same.",
+      "Applies gender-responsive practice in teaching, learner support, and the preparation of course materials, using gender-balanced examples and scenarios."
     ],
-    "tags": ["TVET Policy", "Curriculum Design", "Moodle", "E-Learning", "Digital Transformation", "Leadership"]
+    "tags": ["Teaching", "Moodle", "Curriculum"]
   },
   {
-    "id": "job-2",
+    "id": "exp-3",
+    "role": "Trainer, Content Developer and Online Facilitator",
+    "company": "EASE Project (delivered on the National Moodle Platform hosted by FTVETI)",
+    "location": "Ethiopia (national)",
+    "startDate": "Sep 2025",
+    "endDate": "Present",
+    "summary": "Designed, developed, and delivered a blended-learning Training-of-Trainers and cascade capacity-building program for approximately 340 trainers drawn from 24 polytechnic TVET institutes across Ethiopia — two online rounds of 20 working days each plus a five-day face-to-face component, 45 expert-days in total.",
+    "bullets": [
+      "Authored more than 10 structured online lessons covering innovative pedagogy, AI in education, digital content development, and Moodle LMS usage and security.",
+      "Designed the courses directly in Moodle on the National Moodle Platform, which he also co-administers, and configured them for delivery to distributed cohorts.",
+      "Included a dedicated module on Universal Design for Learning (UDL) within the digital content development component, and applied UDL principles in the construction of the learning materials themselves.",
+      "Followed a learner-centered design approach throughout: content enabled trainees to construct knowledge actively through collaboration, interactive tools, and personalized learning pathways, with trainers acting as facilitators.",
+      "Online facilitation: moderated discussion forums, delivered live online sessions, provided individual written feedback on trainees' assignments, and monitored and followed up inactive learners throughout both online rounds.",
+      "Assessed trainee-built Moodle courses and digital learning materials against a course-quality checklist developed by the Institute and its partners, complemented by structured peer assessment among participants.",
+      "Delivered the face-to-face follow-on training for participants who completed the online phase.",
+      "Digital content portfolio: nlmsd.ftveti.edu.et"
+    ],
+    "tags": ["Moodle", "Curriculum Design", "Blended Learning", "UDL", "Training"]
+  },
+  {
+    "id": "exp-4",
+    "role": "Program Designer, Lead Facilitator and Lead Trainer",
+    "company": "Ministry of Labor and Skills (MoLS) — \"Digital Competencies for TVET Teachers\"",
+    "location": "Ethiopia (national)",
+    "startDate": "2024",
+    "endDate": "2026",
+    "summary": "Designed and delivered the TVET Trainers Capacity Building Training, run twice during 2025 as a separate program from the EASE assignment.",
+    "bullets": [
+      "Lead Facilitator for the national training program \"Digital Competencies for TVET Teachers\" delivered by the Ministry of Labor and Skills.",
+      "Prepared and delivered training materials covering Universal Design for Learning (UDL), assistive technologies, and AI in education.",
+      "Demonstrated assistive technologies live in face-to-face sessions — Narrator (screen reader), Magnifier, Voice Access, and Live Captions — and trained participants to apply alt text and captioning to their own teaching materials.",
+      "Delivered training on digital literacy, AI in education, digital tools for teaching and learning, and blended-learning delivery, building teachers' digital competency at national scale."
+    ],
+    "tags": ["Training", "UDL", "Assistive Technology", "Digital Literacy"]
+  },
+  {
+    "id": "exp-5",
+    "role": "Moodle Administrator (2021–2023); Co-Administrator, National TVET LMS (2025–Present)",
+    "company": "Federal TVET Institute (FTVETI) Moodle instance; National TVET Learning Management System",
+    "location": "Addis Ababa, Ethiopia",
+    "startDate": "Sep 2021",
+    "endDate": "Present",
+    "summary": "More than four years of hands-on Moodle administration across an institutional and a national Moodle deployment.",
+    "bullets": [
+      "Administered the Federal TVET Institute Moodle instance (09/2021–2023): user and course management across multiple roles, plugin installation and configuration, site maintenance, and administration of online assessments.",
+      "Since 2025, co-administers the National TVET Learning Management System (Moodle), performing the same administrative functions plus student registration and institutional reporting.",
+      "Trained and supported teachers, trainers, and students in the use of Moodle, including preparing them to sit examinations online.",
+      "Built and administered online assessments in Moodle, including quizzes and question banks, and supported teachers in setting assessment criteria for online submissions.",
+      "Adapted Moodle activities for offline and disconnected use and prepared lightweight SCORM packages for smooth delivery in low-bandwidth conditions.",
+      "During the COVID-19 period (2021), enabled students to sit two semesters of final examinations remotely from home via the Moodle Mobile app, providing mobile-first, low-bandwidth examination delivery."
+    ],
+    "tags": ["Moodle Administration", "LMS", "SCORM"]
+  },
+  {
+    "id": "exp-6",
+    "role": "ToT Designer, Trainer and Facilitator",
+    "company": "National TVET digital-literacy and trainer capacity-building program",
+    "location": "Ethiopia (national)",
+    "startDate": "2023",
+    "endDate": "2025",
+    "summary": "Designed and delivered Training-of-Trainers programs reaching more than 1,200 TVET trainers nationwide.",
+    "bullets": [
+      "Training covered digital literacy, digital content development, Moodle LMS, Google Workspace for Education, applied AI, and blended-learning delivery.",
+      "Supported trainers in applying Moodle and other digital tools directly in their own teaching and training contexts, using a cascade model to extend reach across institutions.",
+      "Consistently included assistive technology as a training topic, demonstrating Narrator, Magnifier, Voice Access, and Live Captions in face-to-face sessions."
+    ],
+    "tags": ["Training of Trainers", "Digital Literacy", "Moodle"]
+  },
+  {
+    "id": "exp-7",
+    "role": "Department Project Coordinator",
+    "company": "KOICA Capacity-Building Partnership — Korea International Cooperation Agency (KOICA) and Korea University of Technology and Education (KOREATECH), with FTVETI",
+    "location": "Ethiopia and Republic of Korea",
+    "startDate": "2022",
+    "endDate": "Sep 2026",
+    "summary": "Departmental coordinator for the five-year KOICA capacity-building partnership with the Federal TVET Institute — undertaken as part of his FTVETI duties under a separate partnership agreement.",
+    "bullets": [
+      "Led intensive training for industry professionals and TVET trainers in information technology.",
+      "Coordinated curriculum review and modernization and textbook development for ICT programs.",
+      "Coordinated a pilot digital-content development initiative contributing to national TVET digital transformation.",
+      "Coordinated and facilitated six capacity-building trainings for TVET Institute trainers delivered by Korean experts.",
+      "Completed as participant: \"Online Training Program for TVET Managers in Ethiopia\" (Jun–Jul 2024); \"Local Training Program for TVET Managers in Ethiopia\" (Jul 2024); \"Local training program of enhancing TVETI Trainers' practical training skills in Ethiopia — Information Technology\" (Sep–Oct 2024)."
+    ],
+    "tags": ["Project Coordination", "Curriculum Modernization", "International Partnership"]
+  },
+  {
+    "id": "exp-8",
+    "role": "Project Team Member",
+    "company": "MOPEDE — Capacity Building for Modernizing TVET Pedagogy in Ethiopia (JAMK University of Applied Sciences and Centria University of Applied Sciences, Finland, with FTVETI; funded by the Finnish Ministry for Foreign Affairs)",
+    "location": "Ethiopia and Finland",
+    "startDate": "Sep 2020",
+    "endDate": "Aug 2024",
+    "summary": "Four-year international project team member on a Finnish-funded program to modernize TVET pedagogy in Ethiopia.",
+    "bullets": [
+      "Contributed to the modernization of pedagogical practice in Ethiopian TVET, including learner-centered and digital pedagogy and instructional design.",
+      "Holds a Training-of-Trainers certificate in Instructional Design and Content Development obtained through the MOPEDE project.",
+      "Provided training for TVET instructors on digital content development."
+    ],
+    "tags": ["Pedagogy", "Instructional Design", "International Partnership"]
+  },
+  {
+    "id": "exp-9",
+    "role": "Curriculum Developer, Principal Author, Textbook Writer and Evaluator",
+    "company": "Ministry of Education; Ministry of Labour and Skills; Federal TVET Institute",
+    "location": "Ethiopia (national)",
+    "startDate": "2018",
+    "endDate": "2025",
+    "summary": "National curriculum and textbook development across multiple Ministry of Education and Federal TVET Institute programs.",
+    "bullets": [
+      "2018–2023 — Designer, National Occupational Standards and Curricula for ICT-related TVET Level 3–5 programs.",
+      "Nov 2022 – Feb 2023 — Contributor to the elaboration of the Career and Technical Education Curriculum Framework based on General Education (Certificate of Recognition, Ministry of Education).",
+      "2022 — Principal Author, Vocationalization of General Secondary Education Curriculum Framework, Grades 9–12, integrating hard and soft skills; adopted nationwide.",
+      "Apr 2023 – Jul 2024 — Writer, Web Design and Development Career Pathway for Grades 11 and 12: competency and content flowchart, syllabuses, and Grade 11 student module (Certificate of Recognition, Ministry of Education).",
+      "2022–2025 — Curriculum Developer and Textbook Writer, Career and Technical Education, Grades 9–12, ICT Pathway; writer and evaluator for the Grades 11–12 vocationalization textbooks, applying gender-bias-free standards throughout.",
+      "2020–2025 — Curriculum Developer, four-year Bachelor's programme in Cybersecurity and Information Technology, Federal TVET Institute (launched)."
+    ],
+    "tags": ["Curriculum Design", "Policy", "Textbook Development"]
+  },
+  {
+    "id": "exp-10",
     "role": "ICT Instructor",
     "company": "Ethio-Italy Polytechnic College",
     "location": "Dire Dawa, Ethiopia",
     "startDate": "Feb 2010",
     "endDate": "Jun 2011",
-    "summary": "Taught core ICT courses to TVET students.",
+    "summary": "Delivered ICT training to TVET trainees at Level 1–4, covering computer fundamentals, office applications, hardware maintenance, and networking, including practical workshop instruction and assessment of trainee competence.",
     "bullets": [],
     "tags": ["Teaching", "ICT"]
   },
   {
-    "id": "job-3",
+    "id": "exp-11",
     "role": "ICT Workshop Technician",
     "company": "Dire Dawa Polytechnic College",
     "location": "Dire Dawa, Ethiopia",
     "startDate": "Sep 2009",
     "endDate": "Feb 2010",
-    "summary": "Provided technical support and maintenance for the college's ICT training workshop.",
+    "summary": "Maintained and supported the college's ICT laboratories and equipment and provided technical support to trainers and trainees during practical workshop sessions.",
     "bullets": [],
     "tags": ["ICT Support"]
   }

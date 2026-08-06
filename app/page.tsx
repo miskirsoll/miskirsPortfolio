@@ -110,6 +110,14 @@ export default function Home() {
             </Reveal>
           ))}
         </div>
+        <div className="mt-8">
+          <Link
+            href="/certificates"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:underline"
+          >
+            View certifications & training <ArrowRight size={15} />
+          </Link>
+        </div>
       </Section>
 
       {featuredProjects.length > 0 && (

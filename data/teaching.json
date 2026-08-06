@@ -4,7 +4,7 @@
     "title": "Undergraduate ICT Courses",
     "audience": "TVET undergraduate students",
     "period": "2015 - Present",
-    "description": "Courses taught: Computer Fundamentals, Database Management Systems (DBMS), C++ Programming, Network Fundamentals, Java Programming, Multimedia Development, Web Programming, and Web Development (HTML, CSS, JavaScript).",
+    "description": "Courses taught: Computer Fundamentals, Database Management Systems (DBMS), Network Fundamentals, Multimedia Development, Web Programming and Web Development (HTML, CSS, JavaScript), and Java, C++, and PHP Programming.",
     "materials": []
   },
   {
@@ -18,8 +18,8 @@
   {
     "id": "teach-3",
     "title": "TVET Trainer Capacity-Building (EASE Project)",
-    "audience": "Trainers from 24 polytechnic TVET institutes",
-    "period": "2023 - 2025",
+    "audience": "~340 trainers from 24 polytechnic TVET institutes",
+    "period": "2025 - Present",
     "description": "Designed and delivered a blended-learning program (two 20-day online rounds plus 5 days face-to-face) with 10+ authored lessons on innovative pedagogy, AI in education, digital content development, and Moodle LMS usage and security.",
     "materials": [
       { "label": "Digital Content Portfolio", "fileUrl": "https://nlmsd.ftveti.edu.et" }

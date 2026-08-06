@@ -6,14 +6,17 @@
       "Digital Transformation Leadership",
       "Competency-Based Curriculum Design",
       "Digital Content Development",
-      "Inclusive & Accessible Learning Design (UDL)",
       "Gender-Responsive Pedagogy",
       "Project Management"
     ]
   },
   {
     "category": "E-Learning & LMS",
-    "items": ["Moodle", "Moodle System Administration", "Canvas", "Open edX", "Google Classroom", "Kolibri"]
+    "items": ["Moodle", "Moodle System Administration", "SCORM", "Canvas", "Open edX", "Google Classroom", "Kolibri"]
+  },
+  {
+    "category": "Accessibility & Inclusive Design",
+    "items": ["Universal Design for Learning (UDL)", "Assistive Technology (Narrator, Magnifier, Voice Access, Live Captions)", "Alt Text & Captioning"]
   },
   {
     "category": "Authoring & Multimedia Tools",
@@ -21,26 +24,22 @@
   },
   {
     "category": "AI & Prompt Engineering",
-    "items": ["ChatGPT", "Claude AI", "Gemini"]
+    "items": ["ChatGPT", "Claude", "Gemini", "Prompt Engineering"]
   },
   {
     "category": "Programming & Databases",
     "items": ["PHP", "C++", "Java", "Visual Basic (VB6, VB.NET)", "HTML", "CSS", "JavaScript", "SQL Server", "MySQL", "MS Access"]
   },
   {
-    "category": "Platforms & Servers",
-    "items": ["Windows 11", "Windows Server", "Linux (Ubuntu, Red Hat)"]
+    "category": "Platforms & Networking",
+    "items": ["Windows 11", "Windows Server", "Linux (Ubuntu, Red Hat)", "Cisco CCNA Networking", "Huawei HCIA-Datacom"]
   },
   {
-    "category": "Certifications",
-    "items": [
-      "ICDL Professional — ICT in Education",
-      "UNESCO-UNEVOC TVET Leadership & Digitalization Training",
-      "KOICA — Textbook & E-Learning Content Development",
-      "Training Methodology for TVET Teachers",
-      "Cisco Networking Academy — CCNA Exploration 1–4",
-      "Huawei Academy — HCIA-Datacom",
-      "HSK Chinese Proficiency (Levels 1–3)"
-    ]
+    "category": "Office & Productivity",
+    "items": ["Microsoft Office (Word, Excel, PowerPoint)", "Google Workspace for Education", "OpenOffice"]
+  },
+  {
+    "category": "Professional Networks",
+    "items": ["UNESCO-UNEVOC Network", "Cisco Networking Academy Instructor", "Huawei ICT Academy Instructor"]
   }
 ]
