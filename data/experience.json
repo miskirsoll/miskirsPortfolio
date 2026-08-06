@@ -1,47 +1,42 @@
 [
   {
-    "id": "job-3",
-    "role": "Senior Software Engineer",
-    "company": "Example Tech Co.",
-    "location": "Remote",
-    "startDate": "2024-01",
+    "id": "job-1",
+    "role": "Head, Information Technology Department (previously ICT Lecturer)",
+    "company": "Federal Technical and Vocational Education and Training Institute (FTVETI)",
+    "location": "Addis Ababa, Ethiopia",
+    "startDate": "Sep 2015",
     "endDate": "Present",
-    "summary": "Leading development of core product features and mentoring junior engineers.",
+    "summary": "Leading digital transformation, curriculum development, and capacity-building for Ethiopia's TVET system. Joined as ICT Lecturer in 2015 and was appointed Department Head in 2022, taking on institute-wide leadership of the IT Department from January 2021.",
     "bullets": [
-      "Designed and shipped a customer-facing feature used by 10,000+ users",
-      "Reduced page load times by 40% through performance profiling and optimization",
-      "Mentored 3 junior engineers through structured code reviews and pairing"
+      "Designed and delivered a blended-learning Capacity-Building Program for trainers across 24 polytechnic TVET institutes under the EASE project (45 expert-days total), authoring 10+ lessons on innovative pedagogy, AI in education, digital content development, and Moodle LMS usage and security.",
+      "Designed and delivered Training-of-Trainers (ToT) programs for over 1,200 TVET trainers in digital literacy, content development, Moodle LMS, Google Workspace for Education, applied AI, and blended-learning delivery (2023–2025).",
+      "Administer the National TVET Learning Management System (previously the Federal TVET Institute's Moodle instance): user and course management, plugin installation, online assessment administration, and student registration/reporting.",
+      "Principal Author of the Vocationalization of General Secondary Education Curriculum Framework (Grades 9–12), adopted nationwide in 2022; also contributed to national ICT-related TVET occupational standards and curricula (2018–2023).",
+      "Lead Facilitator for \"Digital Competencies for TVET Teachers,\" a national training program by the Ministry of Labour and Skills (2024–2025).",
+      "Department Project Coordinator for the five-year KOICA Capacity-Building Partnership, leading industry training, curriculum modernization, textbook development, and a pilot digital-content initiative."
     ],
-    "tags": ["TypeScript", "React", "Node.js", "Leadership"]
+    "tags": ["TVET Policy", "Curriculum Design", "Moodle", "E-Learning", "Digital Transformation", "Leadership"]
   },
   {
     "id": "job-2",
-    "role": "Software Engineer",
-    "company": "Another Company Ltd.",
-    "location": "Addis Ababa, Ethiopia",
-    "startDate": "2022-03",
-    "endDate": "2023-12",
-    "summary": "Built and maintained internal tools and customer-facing web applications.",
-    "bullets": [
-      "Developed a dashboard that cut manual reporting time by 60%",
-      "Collaborated cross-functionally with design and product teams",
-      "Introduced automated testing, raising coverage from 20% to 75%"
-    ],
-    "tags": ["JavaScript", "Python", "PostgreSQL"]
+    "role": "ICT Instructor",
+    "company": "Ethio-Italy Polytechnic College",
+    "location": "Dire Dawa, Ethiopia",
+    "startDate": "Feb 2010",
+    "endDate": "Jun 2011",
+    "summary": "Taught core ICT courses to TVET students.",
+    "bullets": [],
+    "tags": ["Teaching", "ICT"]
   },
   {
-    "id": "job-1",
-    "role": "Junior Developer / Teaching Assistant",
-    "company": "University / Bootcamp",
-    "location": "Addis Ababa, Ethiopia",
-    "startDate": "2020-09",
-    "endDate": "2022-02",
-    "summary": "Taught introductory programming courses while working on early software projects.",
-    "bullets": [
-      "Taught programming fundamentals to 100+ students across multiple cohorts",
-      "Built small web applications as part of coursework and personal projects",
-      "Held weekly office hours and created supplementary learning materials"
-    ],
-    "tags": ["Teaching", "Python", "Web Development"]
+    "id": "job-3",
+    "role": "ICT Workshop Technician",
+    "company": "Dire Dawa Polytechnic College",
+    "location": "Dire Dawa, Ethiopia",
+    "startDate": "Sep 2009",
+    "endDate": "Feb 2010",
+    "summary": "Provided technical support and maintenance for the college's ICT training workshop.",
+    "bullets": [],
+    "tags": ["ICT Support"]
   }
 ]

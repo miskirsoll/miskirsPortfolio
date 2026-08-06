@@ -1,11 +1,29 @@
 [
   {
     "id": "edu-1",
-    "degree": "B.Sc. in Computer Science",
-    "institution": "Example University",
+    "degree": "MSc in Information Science (Information Systems)",
+    "institution": "Addis Ababa University",
     "location": "Addis Ababa, Ethiopia",
-    "startDate": "2016",
+    "startDate": "",
     "endDate": "2020",
-    "details": "Graduated with a focus on software engineering and data structures. Replace with your actual degree details in data/education.json."
+    "details": ""
+  },
+  {
+    "id": "edu-2",
+    "degree": "BSc in Information Technology",
+    "institution": "Federal TVET Institute",
+    "location": "Addis Ababa, Ethiopia",
+    "startDate": "",
+    "endDate": "2015",
+    "details": "Graduated with Great Distinction."
+  },
+  {
+    "id": "edu-3",
+    "degree": "Diploma in Information Technology",
+    "institution": "Dire Dawa Polytechnic College",
+    "location": "Dire Dawa, Ethiopia",
+    "startDate": "",
+    "endDate": "2008",
+    "details": "Graduated with Great Distinction."
   }
 ]

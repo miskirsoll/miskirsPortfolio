@@ -3,7 +3,7 @@ import { Download } from "lucide-react";
 import Section from "@/components/Section";
 import Reveal from "@/components/Reveal";
 import ExperienceItem from "@/components/ExperienceItem";
-import { getExperience, getEducation, getProfile } from "@/lib/content";
+import { getExperience, getEducation, getProfile, getPublications } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Experience",
@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function ExperiencePage() {
   const experience = getExperience();
   const education = getEducation();
+  const publications = getPublications();
   const profile = getProfile();
 
   return (
@@ -46,7 +47,7 @@ export default function ExperiencePage() {
         </div>
       </Section>
 
-      <Section title="Education" className="pb-24">
+      <Section title="Education" className={publications.length > 0 ? "" : "pb-24"}>
         <div className="space-y-6">
           {education.map((item) => (
             <div
@@ -58,19 +59,36 @@ export default function ExperiencePage() {
                   {item.degree}
                 </h3>
                 <span className="text-sm text-muted">
-                  {item.startDate} — {item.endDate}
+                  {item.startDate ? `${item.startDate} — ${item.endDate}` : item.endDate}
                 </span>
               </div>
               <p className="mt-1 text-sm text-muted">
                 {item.institution} · {item.location}
               </p>
-              <p className="mt-2 text-sm text-foreground/90">
-                {item.details}
-              </p>
+              {item.details && (
+                <p className="mt-2 text-sm text-foreground/90">
+                  {item.details}
+                </p>
+              )}
             </div>
           ))}
         </div>
       </Section>
+
+      {publications.length > 0 && (
+        <Section title="Selected Publications" className="pb-24">
+          <ul className="space-y-4">
+            {publications.map((pub, i) => (
+              <li
+                key={i}
+                className="rounded-2xl border border-border bg-surface p-5 text-sm leading-relaxed text-foreground/90"
+              >
+                {pub}
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
     </>
   );
 }

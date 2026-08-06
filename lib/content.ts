@@ -5,6 +5,7 @@ import skills from "@/data/skills.json";
 import projects from "@/data/projects.json";
 import documents from "@/data/documents.json";
 import teaching from "@/data/teaching.json";
+import publications from "@/data/publications.json";
 
 export type Profile = typeof profile;
 
@@ -102,4 +103,8 @@ export function getDocumentsByCategory(): Record<string, DocumentItem[]> {
 
 export function getTeaching(): TeachingItem[] {
   return teaching;
+}
+
+export function getPublications(): string[] {
+  return publications;
 }

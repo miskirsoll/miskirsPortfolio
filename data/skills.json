@@ -1,22 +1,46 @@
 [
   {
-    "category": "Languages",
-    "items": ["JavaScript", "TypeScript", "Python", "SQL"]
+    "category": "TVET & Curriculum",
+    "items": [
+      "TVET Policy & Strategy",
+      "Digital Transformation Leadership",
+      "Competency-Based Curriculum Design",
+      "Digital Content Development",
+      "Inclusive & Accessible Learning Design (UDL)",
+      "Gender-Responsive Pedagogy",
+      "Project Management"
+    ]
   },
   {
-    "category": "Frontend",
-    "items": ["React", "Next.js", "Tailwind CSS", "HTML/CSS"]
+    "category": "E-Learning & LMS",
+    "items": ["Moodle", "Moodle System Administration", "Canvas", "Open edX", "Google Classroom", "Kolibri"]
   },
   {
-    "category": "Backend",
-    "items": ["Node.js", "Express", "REST APIs", "PostgreSQL"]
+    "category": "Authoring & Multimedia Tools",
+    "items": ["Articulate 360", "Adobe Captivate", "H5P", "eXeLearning", "Lumi", "Mindsmith.ai", "Adobe Photoshop", "Premiere Pro", "After Effects", "Canva", "Blender", "Dreamweaver"]
   },
   {
-    "category": "Tools & Practices",
-    "items": ["Git", "Docker", "CI/CD", "Agile/Scrum", "Testing"]
+    "category": "AI & Prompt Engineering",
+    "items": ["ChatGPT", "Claude AI", "Gemini"]
   },
   {
-    "category": "Teaching",
-    "items": ["Curriculum design", "Public speaking", "Mentoring", "Workshop facilitation"]
+    "category": "Programming & Databases",
+    "items": ["PHP", "C++", "Java", "Visual Basic (VB6, VB.NET)", "HTML", "CSS", "JavaScript", "SQL Server", "MySQL", "MS Access"]
+  },
+  {
+    "category": "Platforms & Servers",
+    "items": ["Windows 11", "Windows Server", "Linux (Ubuntu, Red Hat)"]
+  },
+  {
+    "category": "Certifications",
+    "items": [
+      "ICDL Professional — ICT in Education",
+      "UNESCO-UNEVOC TVET Leadership & Digitalization Training",
+      "KOICA — Textbook & E-Learning Content Development",
+      "Training Methodology for TVET Teachers",
+      "Cisco Networking Academy — CCNA Exploration 1–4",
+      "Huawei Academy — HCIA-Datacom",
+      "HSK Chinese Proficiency (Levels 1–3)"
+    ]
   }
 ]
