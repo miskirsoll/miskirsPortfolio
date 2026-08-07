@@ -42,9 +42,9 @@
     "date": "August 5, 2026",
     "expires": "",
     "credentialId": "WJTK-8ZZV-XH6D",
-    "verifyUrl": "",
+    "verifyUrl": "https://courses.2811academy.com/certificates",
     "description": "8 learning hours on equity, diversity, and inclusion in higher education institutions.",
-    "fileUrl": "",
+    "fileUrl": "/documents/certificates/beyond-gender-academy-certificate.pdf",
     "category": "Certification"
   },
   {
@@ -78,7 +78,7 @@
     "date": "January 30, 2026",
     "expires": "January 29, 2027",
     "credentialId": "wyXz4nF57A",
-    "verifyUrl": "",
+    "verifyUrl": "https://learn.opswatacademy.com/certificate/wyXz4nF57A",
     "description": "CPE Credits: 1.00",
     "fileUrl": "",
     "category": "Certification"
@@ -87,11 +87,11 @@
     "id": "cert-opswat-ofsa",
     "title": "File Security Associate (OFSA)",
     "issuer": "OPSWAT Academy",
-    "date": "February 2026",
-    "expires": "",
-    "credentialId": "",
-    "verifyUrl": "",
-    "description": "",
+    "date": "February 20, 2026",
+    "expires": "February 20, 2027",
+    "credentialId": "AlnOfdse7w",
+    "verifyUrl": "https://learn.opswatacademy.com/certificate/AlnOfdse7w",
+    "description": "CPE Credits: 1.25",
     "fileUrl": "",
     "category": "Certification"
   },
@@ -101,8 +101,8 @@
     "issuer": "OPSWAT Academy",
     "date": "February 17, 2026",
     "expires": "February 17, 2027",
-    "credentialId": "cRjhjPoIQw",
-    "verifyUrl": "",
+    "credentialId": "cRjhjPolQw",
+    "verifyUrl": "https://learn.opswatacademy.com/certificate/cRjhjPolQw",
     "description": "CPE Credits: 0.50",
     "fileUrl": "",
     "category": "Certification"
