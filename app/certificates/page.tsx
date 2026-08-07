@@ -9,7 +9,8 @@ export const metadata: Metadata = {
 };
 
 const CATEGORY_LABELS: Record<string, string> = {
-  Certification: "Certifications & Training",
+  Certification: "Certifications",
+  Training: "International Training & Study Visits",
   Recognition: "Recognition & Professional Service",
 };
 
